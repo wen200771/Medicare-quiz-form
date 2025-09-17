@@ -1,0 +1,655 @@
+/* 引入設計樣本 v1.12.5 */
+@import url("design-system.css");
+
+/* LINE 按鈕專用樣式 */
+.quiz-line-btn {
+  background: #3A4972 !important;
+  color: white !important;
+  border-color: #3A4972 !important;
+}
+
+.quiz-line-btn:hover {
+  background: #2d3a5a !important;
+  border-color: #2d3a5a !important;
+}
+
+/* 更強力的覆蓋 */
+#quiz-line-group,
+#skin-quiz-app #quiz-line-group,
+.quiz-btn#quiz-line-group {
+  background: #3A4972 !important;
+  color: white !important;
+  border-color: #3A4972 !important;
+  white-space: normal !important;
+  word-wrap: break-word !important;
+  line-height: 1.3 !important;
+  min-height: 60px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+#quiz-line-group:hover,
+#skin-quiz-app #quiz-line-group:hover,
+.quiz-btn#quiz-line-group:hover {
+  background: #2d3a5a !important;
+  border-color: #2d3a5a !important;
+  color: white !important;
+}
+
+/* 手機版LINE按鈕響應式樣式 */
+@media (max-width: 768px) {
+  #quiz-line-group,
+  #skin-quiz-app #quiz-line-group,
+  .quiz-btn#quiz-line-group {
+    font-size: 0.9rem !important;
+    padding: 0.8rem 0.5rem !important;
+    min-height: 70px !important;
+    line-height: 1.2 !important;
+  }
+}
+
+@media (max-width: 480px) {
+  #quiz-line-group,
+  #skin-quiz-app #quiz-line-group,
+  .quiz-btn#quiz-line-group {
+    font-size: 0.85rem !important;
+    padding: 0.7rem 0.3rem !important;
+    min-height: 80px !important;
+    line-height: 1.1 !important;
+  }
+}
+
+body {
+  background: var(--background);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  color: var(--foreground);
+}
+
+#skin-quiz-app {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2.5rem 2rem;
+  position: relative;
+}
+
+#skin-quiz-app,
+#skin-quiz-app * {
+  color: rgb(34, 34, 34) !important; /* fallback for html2canvas */
+}
+
+/* 確保主要元素有正確的 RGB 顏色 - html2canvas 相容性 */
+#skin-quiz-app .quiz-title {
+  color: rgb(115, 182, 228) !important; /* fallback for html2canvas - #73B6E4 */
+}
+
+#skin-quiz-app .quiz-progress-bar {
+  background: rgb(
+    115,
+    182,
+    228
+  ) !important; /* fallback for html2canvas - #73B6E4 */
+}
+
+/* 為所有使用 CSS 變數的元素添加 RGB fallback */
+#skin-quiz-app .quiz-option {
+  background: rgb(255, 255, 255) !important; /* fallback for html2canvas */
+  border-color: rgb(226, 232, 240) !important; /* fallback for html2canvas */
+  color: rgb(51, 65, 85) !important; /* fallback for html2canvas */
+}
+
+#skin-quiz-app .quiz-option:hover {
+  border-color: rgb(
+    115,
+    182,
+    228
+  ) !important; /* fallback for html2canvas - #73B6E4 */
+  background: rgb(241, 245, 249) !important; /* fallback for html2canvas */
+}
+
+#skin-quiz-app .quiz-skincare-btn {
+  background: rgb(255, 255, 255) !important; /* fallback for html2canvas */
+  border-color: rgb(226, 232, 240) !important; /* fallback for html2canvas */
+  color: rgb(51, 65, 85) !important; /* fallback for html2canvas */
+}
+
+#skin-quiz-app .quiz-skincare-btn:hover {
+  border-color: rgb(
+    115,
+    182,
+    228
+  ) !important; /* fallback for html2canvas - #73B6E4 */
+  background: rgb(241, 245, 249) !important; /* fallback for html2canvas */
+}
+
+#skin-quiz-app .quiz-question {
+  color: rgb(51, 65, 85) !important; /* fallback for html2canvas */
+}
+
+#skin-quiz-app .quiz-desc {
+  color: rgb(100, 116, 139) !important; /* fallback for html2canvas */
+}
+
+#skin-quiz-app .quiz-info-input {
+  background: rgb(255, 255, 255) !important; /* fallback for html2canvas */
+  border-color: rgb(226, 232, 240) !important; /* fallback for html2canvas */
+  color: rgb(51, 65, 85) !important; /* fallback for html2canvas */
+}
+
+#skin-quiz-app .quiz-info-input:focus {
+  border-color: rgb(
+    115,
+    182,
+    228
+  ) !important; /* fallback for html2canvas - #73B6E4 */
+}
+
+#skin-quiz-app .quiz-info-input::placeholder {
+  color: rgb(148, 163, 184) !important; /* fallback for html2canvas */
+}
+
+#skin-quiz-app .quiz-option.selected {
+  background: rgb(
+    115,
+    182,
+    228
+  ) !important; /* fallback for html2canvas - #73B6E4 */
+  color: rgb(255, 255, 255) !important; /* fallback for html2canvas */
+  border-color: rgb(
+    115,
+    182,
+    228
+  ) !important; /* fallback for html2canvas - #73B6E4 */
+}
+
+#skin-quiz-app .quiz-btn {
+  background: rgb(
+    115,
+    182,
+    228
+  ) !important; /* fallback for html2canvas - #73B6E4 */
+  color: rgb(255, 255, 255) !important; /* fallback for html2canvas */
+}
+
+#skin-quiz-app .quiz-btn:hover {
+  background: rgb(
+    95,
+    162,
+    218
+  ) !important; /* fallback for html2canvas - darker #73B6E4 */
+}
+
+#skin-quiz-app .quiz-skincare-btn.selected {
+  background: rgb(
+    115,
+    182,
+    228
+  ) !important; /* fallback for html2canvas - #73B6E4 */
+  color: rgb(255, 255, 255) !important; /* fallback for html2canvas */
+  border-color: rgb(
+    115,
+    182,
+    228
+  ) !important; /* fallback for html2canvas - #73B6E4 */
+}
+
+.quiz-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+/* h1 和 h2 標籤使用相同的樣式 */
+h1.quiz-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+h2.quiz-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+.quiz-progress {
+  width: 100%;
+  height: 8px;
+  background: var(--muted);
+  border-radius: var(--radius);
+  margin-bottom: 2rem;
+  overflow: hidden;
+}
+
+.quiz-progress-bar {
+  height: 100%;
+  background: var(--primary);
+  border-radius: var(--radius);
+  transition: width 0.4s ease;
+}
+
+.quiz-question {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 1.2rem;
+  margin-top: 1.5rem;
+  line-height: 1.4;
+}
+
+.quiz-options {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+}
+
+.quiz-option {
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  color: var(--foreground);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow);
+}
+
+.quiz-option:hover {
+  border-color: var(--primary);
+  background: var(--accent);
+  transform: translateY(-2px);
+}
+
+.quiz-option.selected {
+  border: 2px solid var(--primary);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.quiz-option input[type="radio"] {
+  accent-color: var(--primary);
+  margin-right: 1rem;
+  transform: scale(1.2);
+}
+
+/* .quiz-btn 樣式用於所有主動作按鈕，首頁、看結果、隨機填寫、下載截圖、重新測驗等都一致 v1.1.8 */
+.quiz-btn,
+.quiz-btn-full {
+  width: 100%;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border: none;
+  border-radius: var(--radius);
+  padding: 1rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow);
+  font-family: var(--font-sans);
+}
+.quiz-btn:hover,
+.quiz-btn-full:hover {
+  background: var(--accent);
+  color: var(--accent-foreground);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.quiz-desc {
+  color: var(--muted-foreground);
+  font-size: 1rem;
+  margin-top: 1.5rem;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.quiz-result-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0 1.5rem 0;
+}
+
+.quiz-result-card {
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1rem;
+  font-size: 1.1rem;
+  color: var(--foreground);
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: all 0.2s ease;
+}
+
+.quiz-result-card:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.quiz-info-input {
+  border-radius: var(--radius);
+  border: 2px solid var(--border);
+  padding: 0.8rem 1rem;
+  width: 100%;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  font-family: var(--font-sans);
+  background: var(--card);
+  color: var(--foreground);
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.quiz-info-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(116, 182, 228, 0.1);
+}
+
+.quiz-info-input::placeholder {
+  color: var(--muted-foreground);
+}
+
+/* 響應式設計 */
+@media (max-width: 768px) {
+  #skin-quiz-app {
+    margin: 1rem;
+    padding: 1.5rem 1rem;
+  }
+
+  .quiz-title {
+    font-size: 1.5rem;
+  }
+
+  h1.quiz-title {
+    font-size: 1.8rem;
+  }
+
+  h2.quiz-title {
+    font-size: 1.4rem;
+  }
+
+  .quiz-question {
+    font-size: 1.1rem;
+  }
+
+  .quiz-option {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+
+  .quiz-result-cards {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .quiz-btn,
+  .quiz-btn-full {
+    font-size: 1rem;
+    padding: 0.9rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  #skin-quiz-app {
+    margin: 0.5rem;
+    padding: 1rem 0.8rem;
+  }
+
+  .quiz-title {
+    font-size: 1.3rem;
+  }
+
+  h1.quiz-title {
+    font-size: 1.6rem;
+  }
+
+  h2.quiz-title {
+    font-size: 1.2rem;
+  }
+
+  .quiz-question {
+    font-size: 1rem;
+  }
+
+  .quiz-option {
+    font-size: 0.95rem;
+    padding: 0.8rem;
+  }
+}
+
+/* 個人資料頁分組樣式 */
+.quiz-info-group {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.quiz-info-group-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0 0 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--primary);
+}
+
+.quiz-info-field {
+  margin-bottom: 1rem;
+}
+
+.quiz-info-field label {
+  display: block;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 0.5rem;
+}
+
+.quiz-info-input {
+  width: 100%;
+  padding: 0.8rem;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-family: var(--font-sans);
+  background: var(--background);
+  color: var(--foreground);
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.quiz-info-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(116, 182, 228, 0.1);
+}
+
+.quiz-info-input::placeholder {
+  color: var(--muted-foreground);
+}
+
+/* 單選按鈕組 */
+.quiz-radio-group {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.quiz-radio-btn {
+  flex: 1;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--foreground);
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s;
+  box-shadow: var(--shadow);
+  user-select: none;
+}
+
+.quiz-radio-btn.selected {
+  border: 2px solid var(--primary);
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.quiz-radio-btn:hover {
+  border-color: var(--primary);
+  transform: translateY(-1px);
+}
+
+/* 複選框組 */
+.quiz-checkbox-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.quiz-checkbox-item {
+  display: flex;
+  align-items: center;
+  padding: 0.8rem;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.95rem;
+}
+
+.quiz-checkbox-item:hover {
+  border-color: var(--primary);
+  background: var(--accent);
+}
+
+.quiz-checkbox-item input[type="checkbox"] {
+  margin-right: 0.5rem;
+  transform: scale(1.2);
+}
+
+/* 個人資料頁保養習慣選項大按鈕式 */
+.quiz-skincare-group {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.quiz-skincare-btn {
+  flex: 1;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--foreground);
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s;
+  box-shadow: var(--shadow);
+  user-select: none;
+}
+.quiz-skincare-btn.selected,
+.quiz-skincare-btn:focus {
+  border: 2px solid var(--primary);
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+.quiz-skincare-btn:hover {
+  border-color: var(--primary);
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+
+#quiz-random-fill {
+  background: var(--muted);
+  color: var(--primary-foreground) !important;
+  font-weight: 600;
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  font-size: 1.1rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  width: 100%;
+  transition: all 0.2s;
+}
+#quiz-random-fill:hover {
+  background: var(--accent);
+  color: var(--accent-foreground) !important;
+}
+
+/* v1.2.0 */
+.quiz-question-block {
+  margin-bottom: 2.2rem;
+}
+.quiz-btn,
+button.quiz-btn,
+input.quiz-btn {
+  width: 100%;
+  background: var(--primary) !important;
+  color: var(--primary-foreground) !important;
+  border: none !important;
+  border-radius: var(--radius) !important;
+  padding: 1rem 0 !important;
+  font-size: 1.1rem !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  margin-top: 1rem !important;
+  margin-bottom: 1rem !important;
+  transition: all 0.2s ease !important;
+  box-shadow: var(--shadow) !important;
+  font-family: var(--font-sans) !important;
+}
+.quiz-btn:hover,
+button.quiz-btn:hover,
+input.quiz-btn:hover {
+  background: var(--accent) !important;
+  color: var(--accent-foreground) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* v1.2.1 */
+
+/* v1.2.2 */
+
+#skin-quiz-app .quiz-type-main {
+  color: rgb(115, 182, 228) !important; /* fallback for html2canvas - #73B6E4 */
+}
+#skin-quiz-app .quiz-result-card {
+  background: rgb(239, 246, 255) !important; /* fallback for html2canvas */
+}

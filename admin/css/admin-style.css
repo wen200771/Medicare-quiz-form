@@ -1,0 +1,1005 @@
+/* 引入設計樣本 v1.14.4 */
+@import url("../../public/css/design-system.css");
+
+/* ===== 強制覆蓋 WordPress 後台樣式 ===== */
+.skin-quiz-admin-wrap .wrap {
+  background: var(--background) !important;
+  color: var(--foreground) !important;
+  font-family: var(--font-sans) !important;
+  padding: 2rem !important;
+  min-height: 100vh !important;
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+}
+
+/* 儀表板標題特殊樣式 - 覆蓋通用h1樣式 */
+.skin-quiz-admin-wrap .wrap h1[style*="color:white"] {
+  color: white !important;
+  font-size: 28px !important;
+  font-weight: 700 !important;
+  margin: 0 !important;
+  letter-spacing: 0.5px !important;
+}
+
+/* 其他h1標題保持原樣 */
+.skin-quiz-admin-wrap .wrap h1:not([style*="color:white"]) {
+  color: var(--primary) !important;
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+  margin-bottom: 2rem !important;
+  letter-spacing: 0.5px !important;
+}
+
+/* ===== 統計卡片樣式 ===== */
+.skin-quiz-admin-wrap .skin-quiz-cards-row {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) !important;
+  gap: 1.5rem !important;
+  margin-bottom: 3rem !important;
+  width: 100% !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-card {
+  background: var(--card) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: var(--shadow) !important;
+  padding: 2rem 1.5rem !important;
+  text-align: center !important;
+  transition: all 0.3s ease !important;
+  border: 1px solid var(--border) !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15) !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-card .num {
+  font-size: 2.5rem !important;
+  font-weight: 700 !important;
+  color: var(--primary) !important;
+  margin-bottom: 0.5rem !important;
+  line-height: 1 !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-card .num.green {
+  color: #10b981 !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-card .num.orange {
+  color: #f59e0b !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-card .num.red {
+  color: #ef4444 !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-card .label {
+  font-size: 1.1rem !important;
+  color: var(--muted-foreground) !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.5px !important;
+}
+
+/* ===== 圖表區塊樣式 ===== */
+.skin-quiz-admin-wrap .skin-quiz-section {
+  background: var(--card) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: var(--shadow) !important;
+  padding: 3.5rem 2.5rem 2.5rem 2.5rem !important;
+  margin-bottom: 2rem !important;
+  border: 1px solid var(--border) !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-section h3 {
+  color: var(--primary) !important;
+  font-size: 1.4rem !important;
+  font-weight: 600 !important;
+  margin-bottom: 2.2rem !important;
+  letter-spacing: 0.3px !important;
+}
+
+.skin-quiz-admin-wrap .chart-desc {
+  font-size: 1rem !important;
+  color: var(--muted-foreground) !important;
+  text-align: center !important;
+  margin-top: 1rem !important;
+  font-weight: 500 !important;
+}
+
+/* ===== 圖表容器 ===== */
+.skin-quiz-admin-wrap .skin-quiz-section canvas {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+/* ===== 表格樣式 ===== */
+.skin-quiz-admin-wrap .widefat {
+  background: var(--card) !important;
+  color: var(--card-foreground) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: var(--shadow) !important;
+  border: 1px solid var(--border) !important;
+  font-size: 14px !important;
+  table-layout: fixed !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+}
+
+.skin-quiz-admin-wrap .widefat th,
+.skin-quiz-admin-wrap .widefat td {
+  white-space: nowrap !important;
+  font-size: 14px !important;
+  padding: 0.4rem 0.2rem !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  border: none !important;
+  background: transparent !important;
+}
+
+/* ===== 表格欄位寬度設定 ===== */
+.skin-quiz-admin-wrap .widefat th:nth-child(1),
+.skin-quiz-admin-wrap .widefat td:nth-child(1) {
+  width: 35px !important;
+  text-align: center !important;
+}
+
+.skin-quiz-admin-wrap .widefat th:nth-child(2),
+.skin-quiz-admin-wrap .widefat td:nth-child(2) {
+  width: 50px !important;
+  text-align: center !important;
+}
+
+.skin-quiz-admin-wrap .widefat th:nth-child(3),
+.skin-quiz-admin-wrap .widefat td:nth-child(3) {
+  width: 110px !important;
+}
+
+.skin-quiz-admin-wrap .widefat th:nth-child(4),
+.skin-quiz-admin-wrap .widefat td:nth-child(4) {
+  width: 140px !important;
+}
+
+.skin-quiz-admin-wrap .widefat th:nth-child(5),
+.skin-quiz-admin-wrap .widefat td:nth-child(5) {
+  width: 45px !important;
+  text-align: center !important;
+}
+
+.skin-quiz-admin-wrap .widefat th:nth-child(6),
+.skin-quiz-admin-wrap .widefat td:nth-child(6) {
+  width: 45px !important;
+  text-align: center !important;
+}
+
+.skin-quiz-admin-wrap .widefat th:nth-child(7),
+.skin-quiz-admin-wrap .widefat td:nth-child(7) {
+  width: 110px !important;
+  text-align: center !important;
+}
+
+.skin-quiz-admin-wrap .widefat th:nth-child(8),
+.skin-quiz-admin-wrap .widefat td:nth-child(8),
+.skin-quiz-admin-wrap .widefat th:nth-child(9),
+.skin-quiz-admin-wrap .widefat td:nth-child(9),
+.skin-quiz-admin-wrap .widefat th:nth-child(10),
+.skin-quiz-admin-wrap .widefat td:nth-child(10),
+.skin-quiz-admin-wrap .widefat th:nth-child(11),
+.skin-quiz-admin-wrap .widefat td:nth-child(11) {
+  width: 35px !important;
+  text-align: center !important;
+}
+
+.skin-quiz-admin-wrap .widefat th:nth-child(12),
+.skin-quiz-admin-wrap .widefat td:nth-child(12) {
+  width: 180px !important;
+  white-space: normal !important;
+  word-wrap: break-word !important;
+  line-height: 1.3 !important;
+}
+
+.skin-quiz-admin-wrap .widefat th:nth-child(13),
+.skin-quiz-admin-wrap .widefat td:nth-child(13) {
+  width: 50px !important;
+  text-align: center !important;
+}
+
+.skin-quiz-admin-wrap .widefat th:nth-child(14),
+.skin-quiz-admin-wrap .widefat td:nth-child(14) {
+  width: 70px !important;
+  text-align: center !important;
+}
+
+/* ===== 排序功能樣式 ===== */
+.skin-quiz-admin-wrap .sortable {
+  cursor: pointer !important;
+  user-select: none !important;
+}
+
+.skin-quiz-admin-wrap .sortable:hover {
+  background: var(--muted) !important;
+}
+
+.skin-quiz-admin-wrap .sort-arrows {
+  display: inline-block !important;
+  margin-left: 12px !important;
+  vertical-align: middle !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+.skin-quiz-admin-wrap .sortable {
+  position: relative !important;
+  padding-right: 30px !important;
+}
+
+/* 篩選器按鈕樣式 */
+.skin-quiz-admin-wrap .filter-select {
+  position: relative !important;
+  padding-right: 25px !important;
+  min-width: 120px !important;
+}
+
+.skin-quiz-admin-wrap .filter-select::after {
+  content: "▼" !important;
+  position: absolute !important;
+  right: 8px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  font-size: 10px !important;
+  color: var(--muted-foreground) !important;
+  pointer-events: none !important;
+}
+
+.skin-quiz-admin-wrap .sort-asc {
+  color: var(--primary) !important;
+}
+
+.skin-quiz-admin-wrap .sort-desc {
+  color: var(--primary) !important;
+}
+
+/* ===== 表格標題樣式 ===== */
+.skin-quiz-admin-wrap .widefat th {
+  background: var(--muted) !important;
+  color: var(--muted-foreground) !important;
+  font-weight: 600 !important;
+  font-size: 13px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  border-bottom: 2px solid var(--border) !important;
+}
+
+/* ===== 表格內容樣式 ===== */
+.skin-quiz-admin-wrap .widefat td {
+  border-bottom: 1px solid var(--border) !important;
+  vertical-align: middle !important;
+}
+
+.skin-quiz-admin-wrap .widefat tr:hover {
+  background: var(--muted) !important;
+}
+
+.skin-quiz-admin-wrap .widefat tr:last-child td {
+  border-bottom: none !important;
+}
+
+/* ===== 按鈕樣式 ===== */
+.skin-quiz-admin-wrap .button,
+.skin-quiz-admin-wrap input[type="submit"] {
+  background: var(--primary) !important;
+  color: white !important;
+  border: none !important;
+  padding: 8px 16px !important;
+  border-radius: var(--radius) !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  text-decoration: none !important;
+  display: inline-block !important;
+  line-height: 1.5 !important;
+}
+
+.skin-quiz-admin-wrap .button:hover,
+.skin-quiz-admin-wrap input[type="submit"]:hover {
+  background: var(--primary-foreground) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* 詳情按鈕樣式 */
+.skin-quiz-admin-wrap .skin-quiz-detail-btn {
+  background: var(--primary) !important;
+  color: white !important;
+  border: none !important;
+  padding: 6px 12px !important;
+  border-radius: 4px !important;
+  cursor: pointer !important;
+  font-size: 12px !important;
+  transition: all 0.2s ease !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-detail-btn:hover {
+  background: var(--accent) !important;
+  color: var(--accent-foreground) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* 詳情視窗關閉按鈕樣式 */
+.skin-quiz-admin-wrap #skin-quiz-detail-close {
+  background: var(--primary) !important;
+  color: white !important;
+  border: none !important;
+  padding: 6px 12px !important;
+  border-radius: 4px !important;
+  cursor: pointer !important;
+  font-size: 12px !important;
+  transition: all 0.2s ease !important;
+}
+
+.skin-quiz-admin-wrap #skin-quiz-detail-close:hover {
+  background: var(--accent) !important;
+  color: var(--accent-foreground) !important;
+  transform: translateY(-1px) !important;
+}
+
+/* 設定頁面儲存按鈕樣式 */
+.skin-quiz-admin-wrap #skin-quiz-settings-form .button-primary {
+  background: var(--primary) !important;
+  color: white !important;
+  border: none !important;
+  padding: 12px 30px !important;
+  border-radius: 8px !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.skin-quiz-admin-wrap #skin-quiz-settings-form .button-primary:hover {
+  background: var(--accent) !important;
+  color: var(--accent-foreground) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* ===== 模態框樣式 ===== */
+.skin-quiz-admin-wrap #skin-quiz-detail-modal {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: rgba(0, 0, 0, 0.5) !important;
+  z-index: 9999 !important;
+  display: none !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow-y: auto !important;
+  padding: 40px 20px !important;
+}
+
+.skin-quiz-admin-wrap #skin-quiz-detail-modal > div {
+  background: var(--card) !important;
+  border-radius: var(--radius) !important;
+  padding: 2rem !important;
+  max-width: 900px !important;
+  width: 90% !important;
+  max-height: calc(100vh - 80px) !important;
+  overflow-y: auto !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3) !important;
+  border: 1px solid var(--border) !important;
+  margin: 0 auto !important;
+  position: relative !important;
+}
+
+/* 確保模態框在顯示時正確定位 */
+.skin-quiz-admin-wrap #skin-quiz-detail-modal.show {
+  display: flex !important;
+}
+
+/* ===== 膚質統計樣式 ===== */
+.skin-quiz-admin-wrap .skin-type-stats {
+  margin-top: 2rem !important;
+}
+
+.skin-quiz-admin-wrap .skin-type-stats h4 {
+  color: var(--primary) !important;
+  font-size: 1.2rem !important;
+  font-weight: 600 !important;
+  margin-bottom: 1rem !important;
+  border-bottom: 2px solid var(--border) !important;
+  padding-bottom: 0.5rem !important;
+}
+
+.skin-quiz-admin-wrap .skin-type-stats table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+}
+
+.skin-quiz-admin-wrap .skin-type-stats th,
+.skin-quiz-admin-wrap .skin-type-stats td {
+  padding: 0.5rem !important;
+  text-align: left !important;
+  border-bottom: 1px solid var(--border) !important;
+}
+
+.skin-quiz-admin-wrap .skin-type-stats th {
+  background: var(--muted) !important;
+  font-weight: 600 !important;
+  color: var(--muted-foreground) !important;
+}
+
+/* ===== 響應式設計 ===== */
+@media (max-width: 1200px) {
+  .skin-quiz-admin-wrap .skin-quiz-cards-row {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+    gap: 1rem !important;
+  }
+
+  .skin-quiz-admin-wrap .skin-quiz-card {
+    padding: 1.5rem 1rem !important;
+  }
+
+  .skin-quiz-admin-wrap .skin-quiz-card .num {
+    font-size: 2rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .skin-quiz-admin-wrap .wrap {
+    padding: 1rem !important;
+  }
+
+  .skin-quiz-admin-wrap .wrap h1 {
+    font-size: 1.5rem !important;
+  }
+
+  .skin-quiz-admin-wrap .skin-quiz-cards-row {
+    grid-template-columns: 1fr !important;
+  }
+
+  .skin-quiz-admin-wrap .skin-quiz-section {
+    padding: 2rem 1rem !important;
+  }
+
+  .skin-quiz-admin-wrap .skin-quiz-section h3 {
+    font-size: 1.2rem !important;
+  }
+
+  .skin-quiz-admin-wrap .widefat {
+    font-size: 12px !important;
+  }
+
+  .skin-quiz-admin-wrap .widefat th,
+  .skin-quiz-admin-wrap .widefat td {
+    font-size: 12px !important;
+    padding: 0.3rem 0.1rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .skin-quiz-admin-wrap .wrap {
+    padding: 0.5rem !important;
+  }
+
+  .skin-quiz-admin-wrap .skin-quiz-card {
+    padding: 1rem 0.5rem !important;
+  }
+
+  .skin-quiz-admin-wrap .skin-quiz-card .num {
+    font-size: 1.5rem !important;
+  }
+
+  .skin-quiz-admin-wrap .skin-quiz-card .label {
+    font-size: 0.9rem !important;
+  }
+
+  .skin-quiz-admin-wrap .skin-quiz-section {
+    padding: 1rem 0.5rem !important;
+  }
+}
+
+/* ===== 圖表布局 ===== */
+.skin-quiz-admin-wrap .skin-quiz-charts-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)) !important;
+  gap: 2rem !important;
+  margin-bottom: 2rem !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-charts-full {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 2rem !important;
+  margin-bottom: 2rem !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-charts-full .skin-quiz-section {
+  width: 100% !important;
+}
+
+@media (max-width: 900px) {
+  .skin-quiz-admin-wrap .skin-quiz-charts-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ===== Top 5 膚質樣式 ===== */
+.skin-quiz-admin-wrap .skin-quiz-top5 {
+  margin-top: 2rem !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-top5-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+  gap: 1rem !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-top5-card {
+  background: var(--card) !important;
+  border-radius: var(--radius) !important;
+  padding: 1.5rem !important;
+  text-align: center !important;
+  border: 1px solid var(--border) !important;
+  transition: all 0.3s ease !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-top5-card:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-top5-card .type {
+  font-size: 1.2rem !important;
+  font-weight: 600 !important;
+  color: var(--primary) !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-top5-card .count {
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+  color: var(--foreground) !important;
+  margin-bottom: 0.25rem !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-top5-card .percent {
+  font-size: 0.9rem !important;
+  color: var(--muted-foreground) !important;
+  font-weight: 500 !important;
+}
+
+/* ===== 膚質類型列表 ===== */
+.skin-quiz-admin-wrap .skin-quiz-type-flex {
+  display: flex !important;
+  gap: 2rem !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-type-flex-row {
+  display: flex !important;
+  gap: 2rem !important;
+  align-items: flex-start !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-type-list {
+  flex: 1 !important;
+  background: var(--card) !important;
+  border-radius: var(--radius) !important;
+  padding: 1.5rem !important;
+  border: 1px solid var(--border) !important;
+  max-height: 400px !important;
+  overflow-y: auto !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-type-list-item {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 0.75rem 0 !important;
+  border-bottom: 1px solid var(--border) !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-type-list-item:last-child {
+  border-bottom: none !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-type-list-item .type-dot {
+  width: 12px !important;
+  height: 12px !important;
+  border-radius: 50% !important;
+  background: var(--primary) !important;
+  margin-right: 0.75rem !important;
+  flex-shrink: 0 !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-type-list-item .type-label {
+  flex: 1 !important;
+  font-weight: 500 !important;
+  color: var(--foreground) !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-type-list-item .type-percent {
+  font-weight: 600 !important;
+  color: var(--primary) !important;
+}
+
+.skin-quiz-admin-wrap .skin-quiz-type-pie {
+  flex: 1 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 300px !important;
+}
+
+@media (max-width: 900px) {
+  .skin-quiz-admin-wrap .skin-quiz-type-flex-row {
+    flex-direction: column !important;
+  }
+
+  .skin-quiz-admin-wrap .skin-quiz-type-list {
+    max-height: 200px !important;
+  }
+
+  .skin-quiz-admin-wrap .skin-quiz-type-pie {
+    min-height: 200px !important;
+  }
+}
+
+/* ===== 性別圖表圖例 ===== */
+.skin-quiz-admin-wrap .gender-chart-legend .male {
+  color: #3b82f6 !important;
+}
+
+.skin-quiz-admin-wrap .gender-chart-legend .female {
+  color: #ec4899 !important;
+}
+
+/* ===== 統計分析儀表板樣式 ===== */
+.skin-quiz-admin-wrap .dashboard-card {
+  background: var(--card) !important;
+  border-radius: 12px !important;
+  border: 1px solid var(--border) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.3s ease !important;
+}
+
+.skin-quiz-admin-wrap .dashboard-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15) !important;
+  transform: translateY(-2px) !important;
+}
+
+.skin-quiz-admin-wrap .chart-period-btn {
+  padding: 6px 12px !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 6px !important;
+  background: var(--background) !important;
+  color: var(--foreground) !important;
+  font-size: 0.9rem !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+.skin-quiz-admin-wrap .chart-period-btn.active {
+  background: var(--primary) !important;
+  color: white !important;
+  border-color: var(--primary) !important;
+}
+
+.skin-quiz-admin-wrap .chart-period-btn:hover:not(.active) {
+  background: var(--accent) !important;
+  color: var(--accent-foreground) !important;
+}
+
+/* 響應式設計 */
+@media (max-width: 1200px) {
+  .skin-quiz-admin-wrap .dashboard-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+  }
+
+  .skin-quiz-admin-wrap .chart-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .skin-quiz-admin-wrap .dashboard-header {
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+
+  .skin-quiz-admin-wrap .dashboard-search {
+    width: 100% !important;
+  }
+}
+
+/* ===== 儀表板專用樣式 v1.4.6 ===== */
+
+/* 強制覆蓋所有可能的字體大小衝突 */
+.skin-quiz-admin-wrap .wrap h1[style*="color:white"] {
+  color: white !important;
+  font-size: 32px !important;
+  font-weight: 700 !important;
+  margin: 0 !important;
+  letter-spacing: 1px !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+  line-height: 1.2 !important;
+}
+
+/* 統計卡片標題樣式 - 強制覆蓋 */
+.skin-quiz-admin-wrap div[style*="font-size: 18px"] {
+  font-size: 18px !important;
+  color: #666 !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.3px !important;
+  line-height: 1.4 !important;
+  margin-bottom: 0.5rem !important;
+}
+
+/* 統計數字保持大字體 - 強制覆蓋 */
+.skin-quiz-admin-wrap div[style*="font-size: 3rem"] {
+  font-size: 3rem !important;
+  font-weight: 700 !important;
+  color: #333 !important;
+  letter-spacing: -0.5px !important;
+  line-height: 1.1 !important;
+  margin-bottom: 0.5rem !important;
+}
+
+/* 一般文字確保16px - 強制覆蓋 */
+.skin-quiz-admin-wrap div[style*="font-size: 16px"],
+.skin-quiz-admin-wrap span[style*="font-size: 16px"] {
+  font-size: 16px !important;
+  letter-spacing: 0.2px !important;
+  line-height: 1.5 !important;
+}
+
+/* 標籤文字確保16px - 強制覆蓋 */
+.skin-quiz-admin-wrap label[style*="font-size: 16px"] {
+  font-size: 16px !important;
+  color: white !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.2px !important;
+  line-height: 1.4 !important;
+  margin-right: 0.5rem !important;
+}
+
+/* 選擇器文字確保16px - 強制覆蓋 */
+.skin-quiz-admin-wrap select[style*="font-size: 16px"] {
+  font-size: 16px !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+  color: #333 !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.2px !important;
+  line-height: 1.4 !important;
+  padding: 8px 12px !important;
+}
+
+/* 覆蓋任何可能影響字體大小的全域規則 */
+.skin-quiz-admin-wrap .wrap h1[style*="color:white"],
+.skin-quiz-admin-wrap div[style*="font-size: 18px"],
+.skin-quiz-admin-wrap div[style*="font-size: 3rem"],
+.skin-quiz-admin-wrap div[style*="font-size: 16px"],
+.skin-quiz-admin-wrap span[style*="font-size: 16px"],
+.skin-quiz-admin-wrap label[style*="font-size: 16px"],
+.skin-quiz-admin-wrap select[style*="font-size: 16px"] {
+  font-size: inherit !important;
+}
+
+/* 改善整體間距和可讀性 */
+.skin-quiz-admin-wrap .wrap {
+  line-height: 1.6 !important;
+}
+
+/* 統計卡片間距改善 */
+.skin-quiz-admin-wrap div[style*="background:#ffffff"] {
+  padding: 2rem !important;
+  margin-bottom: 1rem !important;
+}
+
+/* 圖表標題間距改善 */
+.skin-quiz-admin-wrap h3[style*="font-size:20px"] {
+  letter-spacing: 0.5px !important;
+  line-height: 1.3 !important;
+  margin-bottom: 1.5rem !important;
+}
+
+/* 按鈕間距改善 */
+.skin-quiz-admin-wrap .chart-switch-btn {
+  letter-spacing: 0.3px !important;
+  line-height: 1.4 !important;
+  margin: 0 0.25rem !important;
+}
+
+/* 數據卡片內容間距 */
+.skin-quiz-admin-wrap div[style*="font-size: 16px"] {
+  margin-bottom: 0.5rem !important;
+}
+
+/* 百分比和數字間距 */
+.skin-quiz-admin-wrap span[style*="color:#ef4444"],
+.skin-quiz-admin-wrap span[style*="color:#10b981"] {
+  letter-spacing: 0.2px !important;
+  margin-right: 0.25rem !important;
+}
+
+/* 儀表板卡片樣式 */
+.skin-quiz-admin-wrap .dashboard-card {
+  background: #ffffff !important;
+  border-radius: 16px !important;
+  border: 1px solid #e0e0e0 !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+  padding: 2rem !important;
+  transition: all 0.3s ease !important;
+}
+
+.skin-quiz-admin-wrap .dashboard-card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 8px 32px rgba(115, 182, 228, 0.2) !important;
+}
+
+/* 圖表切換按鈕樣式 */
+.skin-quiz-admin-wrap .chart-switch-btn {
+  padding: 8px 16px !important;
+  border: 2px solid #e0e0e0 !important;
+  border-radius: 8px !important;
+  background: #ffffff !important;
+  color: #333 !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+}
+
+.skin-quiz-admin-wrap .chart-switch-btn.active {
+  background: #73b6e4 !important;
+  color: white !important;
+  border-color: #73b6e4 !important;
+}
+
+.skin-quiz-admin-wrap .chart-switch-btn:hover:not(.active) {
+  background: #f8f9fa !important;
+  border-color: #73b6e4 !important;
+}
+
+/* 圖表容器樣式 */
+.skin-quiz-admin-wrap .chart-container {
+  height: 350px !important;
+  position: relative !important;
+  background: #ffffff !important;
+  border-radius: 12px !important;
+  padding: 1rem !important;
+}
+
+/* 統計數字樣式 */
+.skin-quiz-admin-wrap .stat-number {
+  font-size: 3rem !important;
+  font-weight: 800 !important;
+  color: #333 !important;
+  line-height: 1 !important;
+}
+
+.skin-quiz-admin-wrap .stat-label {
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  color: #666 !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.skin-quiz-admin-wrap .stat-subtitle {
+  font-size: 16px !important;
+  color: #999 !important;
+}
+
+/* 客戶列表樣式 */
+.skin-quiz-admin-wrap .client-item {
+  display: flex !important;
+  align-items: center !important;
+  gap: 1rem !important;
+  padding: 1.2rem !important;
+  background: #f8f9fa !important;
+  border-radius: 12px !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.skin-quiz-admin-wrap .client-item:hover {
+  background: #e3f2fd !important;
+  transform: translateX(4px) !important;
+}
+
+.skin-quiz-admin-wrap .client-avatar {
+  width: 50px !important;
+  height: 50px !important;
+  background: linear-gradient(135deg, #73b6e4 0%, #5a9bc8 100%) !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: white !important;
+  font-weight: 700 !important;
+  font-size: 18px !important;
+  box-shadow: 0 4px 12px rgba(115, 182, 228, 0.3) !important;
+}
+
+.skin-quiz-admin-wrap .client-name {
+  font-weight: 700 !important;
+  color: #333 !important;
+  font-size: 18px !important;
+  margin-bottom: 0.3rem !important;
+}
+
+.skin-quiz-admin-wrap .client-info {
+  font-size: 16px !important;
+  color: #666 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 1rem !important;
+}
+
+.skin-quiz-admin-wrap .skin-type-badge {
+  background: #73b6e4 !important;
+  color: white !important;
+  padding: 0.2rem 0.6rem !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+}
+
+/* 響應式設計 */
+@media (max-width: 1200px) {
+  .skin-quiz-admin-wrap .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .skin-quiz-admin-wrap .chart-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .skin-quiz-admin-wrap .dashboard-header {
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+
+  .skin-quiz-admin-wrap .dashboard-search {
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+  }
+
+  .skin-quiz-admin-wrap .stat-number {
+    font-size: 2rem !important;
+  }
+
+  .skin-quiz-admin-wrap .stat-label {
+    font-size: 16px !important;
+  }
+}
+
+/* 確保圖表正確顯示 */
+.skin-quiz-admin-wrap canvas {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+/* 主色調強制設定 */
+.skin-quiz-admin-wrap .primary-color {
+  color: #73b6e4 !important;
+}
+
+.skin-quiz-admin-wrap .primary-bg {
+  background: #73b6e4 !important;
+}
+
+.skin-quiz-admin-wrap .primary-border {
+  border-color: #73b6e4 !important;
+}
